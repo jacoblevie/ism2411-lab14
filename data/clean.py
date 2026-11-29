@@ -1,4 +1,14 @@
+#1. Which of the three cleaning decisions — drop, fill, or flag — feels most ambiguous to you? What additional information would you want before making that call on real data?
 
+    # I think fill is the most ambiguous, since with drop and flag it's obvious what action to take for each thing that meets the requirements. With fill, you have to decide what to put in that place, whether it be a 1,0 , or the mean, or something else depending on the context of the decision.
+
+#2. Look at your comments. If someone who didn't know the dataset read your script, would they understand why you made each decision? Revise any comment that only says what you did without saying why.
+
+    # My comments show the reason why I run each operation, to change a format error in the dataset. The comment would indicate what the problem is and show them how I solve it with code below.
+
+#3. After running describe(), what is the most important thing you noticed about this dataset that you did not expect when you first loaded it?
+
+    # I did not expect so many missing values, wrong datatypes for analysis was exactly what I expected to find though.
 
 # Exercise 1
 import pandas as pd
